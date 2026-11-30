@@ -6,16 +6,18 @@
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src https://healthchecks.io; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Servidor</title>
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="stylesheet" href="estilo.css">
+<script src="estado.js" defer></script>
 </head>
 <body>
 <main>
   <header>
     <h1>Servidor</h1>
     <p>Este servidor es privado. Para entrar desde fuera de casa necesitas la VPN.</p>
+    <p class="estado" id="estado" role="status">Estado desconocido</p>
   </header>
 
   <section class="tarjeta">
@@ -43,7 +45,7 @@
       <ul>
         <li>Comprueba que la VPN está activada. Si lo está, desactívala y vuelve a activarla.</li>
         <li>No uses la misma configuración en dos dispositivos a la vez.</li>
-        <li>Puede que el servidor esté apagado. Prueba más tarde.</li>
+        <li>Mira arriba si el servidor está encendido. Si no lo está, prueba más tarde.</li>
       </ul>
     </details>
   </section>
