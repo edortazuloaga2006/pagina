@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Instalar la VPN</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Instalar la VPN</h1>
+    <p>Necesitas la configuración que te da el administrador: un código QR o un archivo <code>.conf</code>.</p>
+  </header>
+
+  <nav class="indice" aria-label="Dispositivos">
+    <a href="#windows">Windows</a>
+    <a href="#android">Android</a>
+    <a href="#iphone">iPhone y iPad</a>
+  </nav>
+
+  <section class="tarjeta">
+    <h2>Antes de empezar</h2>
+    <ul>
+      <li>Tu configuración es personal. No la compartas ni la subas a ningún sitio.</li>
+      <li>Usa una configuración distinta en cada dispositivo. Si usas la misma en dos a la vez, se cortarán la conexión.</li>
+      <li>Si pierdes un dispositivo, avisa al administrador para que anule su acceso.</li>
+    </ul>
+  </section>
+
+  <section class="guia" id="windows">
+    <h2>Windows</h2>
+    <ol>
+      <li>Descarga WireGuard desde <a href="https://www.wireguard.com/install/">su web oficial</a> e instálalo.</li>
+      <li>Guarda en el PC el archivo <code>.conf</code> que te han dado.</li>
+      <li>Abre WireGuard, pulsa <strong>Importar túnel(es) desde archivo</strong> y elige ese archivo.</li>
+      <li>Pulsa <strong>Activar</strong>.</li>
+    </ol>
+  </section>
+
+  <section class="guia" id="android">
+    <h2>Android</h2>
+    <ol>
+      <li>Instala <a href="https://play.google.com/store/apps/details?id=com.wireguard.android">WireGuard desde Google Play</a>.</li>
+      <li>Pulsa <strong>+</strong> y elige <strong>Escanear desde código QR</strong>. Si tienes un archivo <code>.conf</code>, elige la opción de importarlo.</li>
+      <li>Ponle un nombre al túnel, sin espacios.</li>
+      <li>Activa el interruptor y acepta el permiso de VPN.</li>
+    </ol>
+  </section>
+
+  <section class="guia" id="iphone">
+    <h2>iPhone y iPad</h2>
+    <ol>
+      <li>Instala <a href="https://apps.apple.com/app/wireguard/id1441195209">WireGuard desde la App Store</a>.</li>
+      <li>Pulsa <strong>+</strong> y elige <strong>Crear desde código QR</strong>. Si tienes un archivo <code>.conf</code>, elige la opción de importarlo.</li>
+      <li>Ponle un nombre al túnel y permite añadir la configuración de VPN.</li>
+      <li>Activa el interruptor.</li>
+    </ol>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Comprueba que funciona</h2>
+    <p>Con la VPN activada, pulsa el botón. Los nombres de los menús pueden cambiar un poco según la versión.</p>
+    <a class="boton" href="https://inicio.betisware.com">Entrar</a>
+    <p class="enlace"><a href="/">Volver y ver si el servidor está encendido</a></p>
+  </section>
+</main>
+</body>
+</html>

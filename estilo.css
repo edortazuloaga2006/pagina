@@ -23,3 +23,9 @@ details p { margin:0 0 1rem; }
 .estado::before { content:""; display:inline-block; width:.6rem; height:.6rem; margin-right:.5rem; border-radius:50%; background:currentColor; }
 .estado.si { color:var(--verde); }
 .estado.no { color:var(--rojo); }
+code { font-family:ui-monospace,monospace; color:var(--texto); }
+.enlace { margin-top:1rem; }
+.indice { display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; margin-bottom:1.5rem; }
+.indice a { padding:.4rem 0; }
+.guia { margin:2.5rem 0; scroll-margin-top:1rem; }
+.guia ol, .tarjeta ul { margin:.8rem 0 0; padding-left:1.4rem; color:var(--suave); }
