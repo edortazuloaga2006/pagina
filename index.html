@@ -6,11 +6,10 @@
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src https://healthchecks.io https://api.github.com; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src https://healthchecks.io; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Servidor</title>
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="stylesheet" href="estilo.css">
-<script src="encender.js" defer></script>
 <script src="estado.js" defer></script>
 </head>
 <body>
@@ -20,24 +19,6 @@
     <p>Este servidor es privado. Para entrar desde fuera de casa necesitas la VPN.</p>
     <p class="estado" id="estado" role="status">Estado desconocido</p>
   </header>
-
-  <section class="tarjeta separada" id="encender" hidden>
-    <h2>Encender el servidor</h2>
-    <button class="boton" type="button" id="encender-boton">Encender</button>
-    <p class="enlace" id="encender-aviso" role="status"></p>
-  </section>
-
-  <section class="tarjeta separada" id="configurar" hidden>
-    <h2>Botón de encendido</h2>
-    <p>La clave se guarda solo en este navegador. No lo hagas en un dispositivo compartido.</p>
-    <form id="configurar-form">
-      <label for="configurar-clave">Clave de GitHub</label>
-      <input id="configurar-clave" type="password" autocomplete="off" spellcheck="false" required>
-      <button class="boton" type="submit" id="configurar-guardar">Guardar</button>
-      <button class="boton secundario" type="button" id="configurar-quitar">Quitar de este navegador</button>
-    </form>
-    <p class="enlace" id="configurar-aviso" role="status"></p>
-  </section>
 
   <section class="tarjeta">
     <h2>¿Ya tienes la VPN?</h2>
@@ -69,6 +50,7 @@
       </ul>
     </details>
   </section>
+  <footer><a href="https://admin.betisware.com">Administrar</a></footer>
 </main>
 </body>
 </html>

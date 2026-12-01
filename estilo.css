@@ -30,11 +30,5 @@ code { font-family:ui-monospace,monospace; color:var(--texto); }
 .guia { margin:2.5rem 0; scroll-margin-top:1rem; }
 .guia ol, .tarjeta ul { margin:.8rem 0 0; padding-left:1.4rem; color:var(--suave); }
 [hidden] { display:none !important; }
-.separada { margin-bottom:1rem; }
-button.boton { margin-right:.5rem; border:0; font:inherit; font-weight:600; cursor:pointer; }
-.secundario, .secundario:hover { background:none; color:var(--texto); box-shadow:inset 0 0 0 1px var(--borde); }
-#configurar label { display:block; margin:1rem 0 .3rem; color:var(--suave); }
-#configurar input { width:100%; min-height:2.75rem; padding:0 .9rem; background:var(--fondo); border:1px solid var(--borde); border-radius:.4rem; color:var(--texto); font:inherit; }
 .enlace:empty { display:none; }
-button:disabled { opacity:.6; cursor:default; }
-.tarjeta button.boton { margin-top:1.1rem; }
+footer { margin-top:2.5rem; font-size:.875rem; }
